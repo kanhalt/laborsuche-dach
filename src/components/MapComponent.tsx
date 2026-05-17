@@ -11,8 +11,8 @@ interface MapComponentProps {
   onSelect: (id: string) => void;
 }
 
-const DEFAULT_CENTER: [number, number] = [48.2082, 16.3738];
-const DEFAULT_ZOOM = 12;
+const DEFAULT_CENTER: [number, number] = [48.1169, 16.3472];
+const DEFAULT_ZOOM = 11;
 
 const MapController: FC<{ selectedProvider: Provider | null }> = ({ selectedProvider }) => {
   const map = useMap();
@@ -24,6 +24,8 @@ const MapController: FC<{ selectedProvider: Provider | null }> = ({ selectedProv
         15,
         { duration: 1.5 }
       );
+    } else {
+      map.flyTo(DEFAULT_CENTER, DEFAULT_ZOOM, { duration: 1.5 });
     }
   }, [selectedProvider, map]);
 

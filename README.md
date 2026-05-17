@@ -19,7 +19,26 @@ npm run dev
 npm run build
 ```
 
-Alternativ kann man das Projekt über Docker starten. Das beiliegende Dockerfile nutzt einen Multi-Stage Build, um die Applikation zu kompilieren und über einen Nginx-Webserver bereitzustellen.
+Alternativ kann man das Projekt über Docker oder Docker Compose starten. Das beiliegende Dockerfile nutzt einen Multi-Stage Build, um die Applikation zu kompilieren und über einen Nginx-Webserver bereitzustellen.
+
+### Option A: Mit Docker Compose (Empfohlen)
+
+Falls du Docker Compose installiert hast, kannst du das Projekt einfach mit einem  Befehl bauen und starten:
+
+```bash
+# Container bauen und starten (erreichbar unter http://localhost:8080)
+docker-compose up
+
+# Alternativ im Hintergrund starten:
+# docker-compose up -d
+
+# Container stoppen
+# docker-compose down
+```
+
+### Option B: Mit klassischen Docker-Befehlen
+
+Alternativ kannst du das Image auch manuell bauen und ausführen:
 
 ```bash
 # Docker Image bauen
@@ -43,17 +62,17 @@ Das Datenmodell in der Datei `data.json` besteht aus einer Liste von Objekten. J
 
 **Lösung für die Kernanforderung (DEXA Body Composition):**
 Um sicherzustellen, dass nur Einrichtungen angezeigt werden, die tatsächliche "Body Composition" Scans anbieten, verfügt jedes Datenobjekt über ein Array namens `services`. 
-Die Filter-Logik in der Anwendung iteriert durch den Datenbestand und prüft dieses Array. Wenn der Filter für DEXA-Scans aktiv ist, wendet der Algorithmus die Bedingung `provider.services.includes('Body Composition')` an. Einrichtungen, die ausschließlich klassische Knochendichtemessungen durchführen und den Begriff "Body Composition" nicht im Services-Array hinterlegt haben, werden somit zuverlässig von der Anzeige ausgeschlossen.
+Die Filter-Logik in der Anwendung iteriert durch den Datenbestand und prüft dieses Array. Wenn der Filter für DEXA-Scans aktiv ist, wendet der Algorithmus die Bedingung `provider.services.includes('Body Composition')` an. Einrichtungen, die ausschließlich klassische Knochendichtemessungen durchführen und den Begriff "Body Composition" nicht im Services-Array hinterlegt haben, werden somit von der Anzeige ausgeschlossen.
 
 ## 5. Datenbeschaffung (Herangehensweise)
 Für den Datensatz im Großraum Wien/Baden wurde folgende Herangehensweise gewählt:
 
 1. **Recherche:** Die Adressen von Laboren und Radiologien wurden über KI-gestützte Suchmaschinen wie Grok, Perplexity, Google KI-Suche und ChatGPT ermittelt.
-   - KI-Modelle können Fließtexte auf Praxis-Websites inhaltlich interpretieren. Dadurch werden auch Einrichtungen erfasst, die auf ihren Webseiten abweichende oder synonyme Begrifflichkeiten verwenden.
+   - KI-Modelle können Fließtexte auf Praxis-Websites inhaltlich interpretieren. Dadurch werden auch Einrichtungen erfasst, die auf ihren Webseiten abweichende oder gleichbedeutende Begrifflichkeiten verwenden.
    - Die KI kann das Internet schnell nach Suchparametern durchsuchen und die Ergebnisse zusammenfassen.
-   - Zudem lassen sich über diese Systeme die gerundeten Koordinaten der Einrichtungen ermitteln.
+   - Zudem lassen sich über die Ki Suchmaschinen die gerundeten Koordinaten der Einrichtungen ermitteln.
 2. **Manuelle Überprüfung:** Die von der KI generierten Ergebnisse wurden anschließend stichprobenartig auf Richtigkeit überprüft.
-3. **Einschränkung von klassischen Scrapern:** Ein reiner Web-Scraper stößt bei dieser Thematik oft auf Hindernisse, da Praxen ihre Websites sehr unterschiedlich strukturieren und in den Texten selten eindeutig zwischen Body Composition und Knochendichtemessung trennen.
+3. **Einschränkung von klassischen Scrapern:** Ein reiner Web-Scraper stößt bei dieser Thematik oft auf Probleme, da Praxen ihre Websites sehr unterschiedlich strukturieren und in den Texten selten eindeutig zwischen Body Composition und Knochendichtemessung trennen.
 
 **Alternative Datenbeschaffung (mit höherem Zeitaufwand):**
 Um bei einer Skalierung automatisiert an Adressen zu gelangen, könnte man nach folgendem Ablauf verfahren:
