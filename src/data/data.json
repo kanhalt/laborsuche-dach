@@ -1,0 +1,185 @@
+[
+    {
+        "id": "at-wie-dexa-01",
+        "name": "Diagnosezentrum med22",
+        "category": "DEXA",
+        "services": [
+            "Body Composition",
+            "Knochendichte"
+        ],
+        "address": "Stadlauer Straße 62, 1220 Wien",
+        "location": {
+            "lat": 48.23117484068469,
+            "lng": 16.45793362613833
+        },
+        "contact": {
+            "phone": "+43 1 2022434",
+            "website": "https://www.dzmed22.at/"
+        },
+        "self_pay": "Ja",
+        "price": "ca. 90 €",
+        "price_description": "DEXA Body Composition Scan"
+    },
+    {
+        "id": "at-wie-dexa-02",
+        "name": "Radiologie Währing",
+        "category": "DEXA",
+        "services": [
+            "Body Composition",
+            "Knochendichte"
+        ],
+        "address": "Währinger Straße 138, 1180 Wien",
+        "location": {
+            "lat": 48.227217387647244,
+            "lng": 16.339891674396412
+        },
+        "contact": {
+            "phone": "+43 1 4706862",
+            "website": "https://www.radiologiewaehring.at/"
+        },
+        "self_pay": "Ja",
+        "price": "auf Anfrage",
+        "price_description": "DEXA Body Composition Scan"
+    },
+    {
+        "id": "at-bad-dexa-01",
+        "name": "DZ Baden",
+        "category": "DEXA",
+        "services": [
+            "Body Composition",
+            "Knochendichte"
+        ],
+        "address": "Elisabethstraße 3, 2500 Baden",
+        "location": {
+            "lat": 48.00270177507709,
+            "lng": 16.236511569216134
+        },
+        "contact": {
+            "phone": "+43 2252 48149",
+            "website": "https://www.dzbaden.at/"
+        },
+        "self_pay": "Ja",
+        "price": "auf Anfrage",
+        "price_description": "DEXA Body Composition Scan"
+    },
+    {
+        "id": "at-wie-lab-01",
+        "name": "SYNLAB Labor Favoriten",
+        "category": "Blutlabor",
+        "services": [
+            "Bluttest Selbstzahler"
+        ],
+        "address": "Otto-Probst-Straße 22-24, 1100 Wien",
+        "location": {
+            "lat": 48.15479033112594,
+            "lng": 16.347666217429854
+        },
+        "contact": {
+            "phone": "+43 1 6150610",
+            "website": "https://www.synlab.at"
+        },
+        "self_pay": "Ja",
+        "price": "nach Parameter",
+        "price_description": "Umfassende Blutbild-Analyse"
+    },
+    {
+        "id": "at-wie-lab-02",
+        "name": "SYNLAB Labor Margareten",
+        "category": "Blutlabor",
+        "services": [
+            "Bluttest Selbstzahler"
+        ],
+        "address": "Stolberggasse 44, 1050 Wien",
+        "location": {
+            "lat": 48.184563270445324,
+            "lng": 16.356617726136285
+        },
+        "contact": {
+            "phone": "+43 1 5453182",
+            "website": "https://www.synlab.at"
+        },
+        "self_pay": "Ja",
+        "price": "nach Parameter",
+        "price_description": "Umfassende Blutbild-Analyse"
+    },
+    {
+        "id": "at-wie-lab-03",
+        "name": "SYNLAB Labor Alsergrund",
+        "category": "Blutlabor",
+        "services": [
+            "Bluttest Selbstzahler"
+        ],
+        "address": "Schwarzspanierstraße 15, 1090 Wien",
+        "location": {
+            "lat": 48.21675499785121,
+            "lng": 16.35746338641799
+        },
+        "contact": {
+            "phone": "+43 1 4022367",
+            "website": "https://www.synlab.at"
+        },
+        "self_pay": "Ja",
+        "price": "nach Parameter",
+        "price_description": "Umfassende Blutbild-Analyse"
+    },
+    {
+        "id": "at-wie-lab-04",
+        "name": "SYNLAB Labor Währing",
+        "category": "Blutlabor",
+        "services": [
+            "Bluttest Selbstzahler"
+        ],
+        "address": "Gymnasiumstraße 39, 1180 Wien",
+        "location": {
+            "lat": 48.23074180561285,
+            "lng": 16.345219205703927
+        },
+        "contact": {
+            "phone": "+43 1 4783441",
+            "website": "https://www.synlab.at"
+        },
+        "self_pay": "Ja",
+        "price": "nach Parameter",
+        "price_description": "Umfassende Blutbild-Analyse"
+    },
+    {
+        "id": "at-wie-lab-05",
+        "name": "SYNLAB Labor Neubau",
+        "category": "Blutlabor",
+        "services": [
+            "Bluttest Selbstzahler"
+        ],
+        "address": "Mariahilfer Straße 82, 1070 Wien",
+        "location": {
+            "lat": 48.19789351099824,
+            "lng": 16.348101866718086
+        },
+        "contact": {
+            "phone": "+43 1 5235151",
+            "website": "https://www.synlab.at"
+        },
+        "self_pay": "Ja",
+        "price": "nach Parameter",
+        "price_description": "Umfassende Blutbild-Analyse"
+    },
+    {
+        "id": "at-wie-lab-06",
+        "name": "SYNLAB Labor Hernals",
+        "category": "Blutlabor",
+        "services": [
+            "Bluttest Selbstzahler"
+        ],
+        "address": "Rosensteingasse 49, 1170 Wien",
+        "location": {
+            "lat": 48.21798411567336,
+            "lng": 16.325928711444945
+        },
+        "contact": {
+            "phone": "+43 1 4856161",
+            "website": "https://www.synlab.at"
+        },
+        "self_pay": "Ja",
+        "price": "nach Parameter",
+        "price_description": "Umfassende Blutbild-Analyse"
+    }
+]
