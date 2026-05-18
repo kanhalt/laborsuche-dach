@@ -92,4 +92,4 @@ Für den Ausbau zu einem produktiven System mit höherer Auslastung empfehlen si
 - **Geocoding von Adressen:** Eine API-Anbindung zur Umwandlung von Straßenadressen in geografische Koordinaten (Geocoding) würde den manuellen Aufwand bei der Datenpflege neuer Labore reduzieren.
 - **Datenvalidierung und Duplikat-Erkennung:** Beim Import neuer Adressen könnte ein Skript prüfen, ob Namen, Telefonnummern oder gleiche Adressen bereits vorliegen, um Dubletten im Datenbestand zu verhindern.
 - **Docker-Setup Erweiterung:** Das bisher implementierte Frontend-Docker-Setup kann auf ein vollständiges `docker-compose`-Setup erweitert werden, das zukünftig auch Backend-Services und Datenbanken einschließt, um das gesamte System mit einem einzigen Befehl lokal oder auf dem Server zu starten.
-
+- **Weitere optimierung des Designs der Anwendung für mobile Geräte bei mehr Zeit.
